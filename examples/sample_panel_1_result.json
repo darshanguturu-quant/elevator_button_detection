@@ -1,0 +1,9 @@
+{
+  "target_floor": 2,
+  "button": {
+    "text": "2",
+    "bbox": [181, 275, 312, 373],
+    "center": [246, 324],
+    "confidence": 0.945
+  }
+}

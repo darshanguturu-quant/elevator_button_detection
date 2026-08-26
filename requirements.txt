@@ -1,0 +1,8 @@
+ultralytics>=8.2,<9
+opencv-python>=4.8
+easyocr>=1.7
+numpy>=1.24
+Pillow>=10.0
+PyYAML>=6.0
+pandas>=2.0
+tqdm>=4.66

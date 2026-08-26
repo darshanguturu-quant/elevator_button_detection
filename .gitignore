@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+runs/
+*.log
+
+# Ignore base weights and raw dataset images
+yolov8n.pt
+data/elevator_buttons/images/
+data/elevator_buttons/labels/
+
+# Keep models/best.pt tracked (6.2 MB)
+!models/best.pt
